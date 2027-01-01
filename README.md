@@ -1,70 +1,56 @@
-# Nobyrune-NX
+# [[Nobyrune-NX]] — A PERFECT [[BIG SHOT]] PORT!!
+
 ![Nobyrune-NX Icon](icon.jpg)
 
-> Multi-chapter Nintendo Switch port builder for **Nobyrune (Chapters 1–3)** running natively on Horizon OS (`2022.0.3.104`). By **Noby & SemikMakesStuff**.
+> MULTI-CHAPTER [[Nintendo Switch]] PORT PATCH FOR **[[Nobyrune]] (CHAPTERS 1–3)** RUNNING NATIVELY ON HORIZON OS (`2022.0.3.104`). BY **NOBY & SEMIKMAKESSTUFF**.
 
 ---
 
-## THE [[#1 Rated Nintendo Switch Port 1997]]!!
+## [[#%?!]] THE PRESSES!!
 
-HEY      EVERY      !! IT'S ME!! EV3RY BUDDY'S FAVORITE [[Number 1 Rated Salesman1997]] BRINGING YOU THE [[Hyperlink Blocked]] YOU'VE BEEN WAITING FOR: **[[Nobyrune (Chapters 1–3)]]** RUNNING [[100% Native]] ON YOUR [[Nintendo Switch™]]!!
+[[Spamton G             ]] IS HERE ON A [[Saturday Night Live]] FOR [[Hyperlink Blocked]] AND [[                             ]] !!
+SOON, I’LL SHOW YOU MY **[[4 left]]** — NOW WITH:
 
-CRAFTED BY THE [[Big Shots]] AT **Noby & SemikMakesStuff**!! NOW WITH:
-* [[Smooth Tastes]] OF MULTI-CHAPTER SELECTION!!
-* [[Sweet, Sweet]] CUSTOM MUSIC & SOUND EFFECTS!!
-* [[Certified Fresh]] CUSTOM DIALOGUE & SAVES!!
-* FULL [[Joy-Con™]] CONTROLS (NO [[Strings Attached]])!!
+* [[1-Click]] **DIRECT `.nsp` DELTA PATCHING** (THESE [[SillyStrings]] CAN’T HOLD YOU [[down, down, down!]])!!
+* [[Smooth Tastes]] OF **MULTI-CHAPTER SELECTION** (FLY INTO [[HEAVEN]] LIKE A [[Real Boy!]])!!
+* [[Sweet, Sweet]] **CUSTOM MUSIC & SOUND EFFECTS** ([[ENL4RGE YOURSELF]])!!
+* [[Certified Fresh]] **CUSTOM DIALOGUE & SAVES** ([[#%?!]] THE [[TrashHeap]] AND THE [[Clown around town!]])!!
+* FULL **[[Joy-Con™]] CONTROLS** (TAKE A FRESH RIDE IN A BRAND NEW [[cungadero]])!!
 
 ## [[BIG SHOT]] COMPATIBILITY STATUS
+
 | CHAPTER | STATUS | [[Customer Satisfaction]] |
 | :--- | :--- | :--- |
-| **[[Chapter 1]]** | **[[100% WORKING!!]]** | TESTED ON REAL [[Nintendo Switch]] HARDWARE!! |
-| **[[Chapter 2]]** | **[[100% WORKING!!]]** | TESTED ON REAL [[Nintendo Switch]] HARDWARE!! |
-| **[[Chapter 3]]** | **[[100% WORKING!!]]** | TESTED ON REAL [[Nintendo Switch]] HARDWARE!! |
+| **[[Chapter 1]]** | **[[100% WORKING!!]]** | TESTED ON REAL [[Nintendo Switch]] HARDWARE |
+| **[[Chapter 2]]** | **[[100% WORKING!!]]** | TESTED ON REAL [[Nintendo Switch]] HARDWARE |
+| **[[Chapter 3]]** | **[[100% WORKING!!]]** | TESTED ON REAL [[Nintendo Switch]] HARDWARE |
 
-## WHAT YOU NEED TO MAKE A [[Specil Deal]]
-TO KEEP THIS REPO FREE OF [[DMCA Takedown Notice]]S, YOU MUST SUPPLY YOUR OWN [[Wacky Stacks]] OF FILES:
-1. A PC COPY OF **[[Nobyrune]]** (Chapters 1–3)
-2. YOUR OWN [[Nintendo Switch]] DUMP OF **DELTARUNE (`2022.0.3.104` / 2022 LTS)** (`exefs`, `options.ini`, AND `preselected_user`)
-3. YOUR CONSOLE'S **`prod.keys`** (DUMPED VIA [[Lockpick_RCM]])
-4. **`hacBrewPack`** (FOR PACKING YOUR [[Brand New]] `.nsp`!!)
+## WHAT YOU NEED FOR THIS LIMITED [[running out of time]] OFFER
 
-## [[Hyperlink Blocked]] FOLDER LAYOUT
-BEFORE RUNNING THE BUILD SCRIPT, ARRANGE YOUR [[Little Sponge]] FILES LIKE THIS:
+AND NOW [[KrisDreemurr]] MY [[Numero Uno!]] CUSTOMER — ONE [[HeartShapedObject]] AND YOU CAN BE [[BIG]] WITH ME!!!!
+SUPPLY YOUR OWN BASE GAME TO KEEP THIS REPO FREE OF [[DMCA Takedown Notice]]S:
 
-```text
-Nobyrune-NX/
-├── Data/
-│   └── prod.keys
-├── Tools/
-│   └── hacbrewpack.exe
-├── nobynx/
-│   ├── ctrl/
-│   │   ├── control.nacp
-│   │   └── icon_AmericanEnglish.dat
-│   ├── exefs/              # Extracted 2022.0.3.104 Switch DELTARUNE exefs
-│   └── romfs/
-│       ├── chapter1_switch/  # game.win, lang/, options.ini, preselected_user, .ogg files
-│       ├── chapter2_switch/  # game.win, lang/, options.ini, preselected_user, .ogg files
-│       ├── chapter3_switch/  # game.win, lang/, options.ini, preselected_user, .ogg files
-│       ├── mus/              # Custom & game .ogg tracks
-│       ├── game.win          # Chapter Select launcher
-│       ├── options.ini
-│       └── preselected_user
-└── build.ps1
-```
+1. YOUR OWN [[Nintendo Switch]] DUMP OF **BASE DELTARUNE (`v1.0.0` / `2022.0.3.104` / 2022 LTS — NO UPDATE)** AS AN **`.nsp`** FILE!!
+2. **[Delta Patcher](https://github.com)** (OR [RomPatcher.js](https://marcrobledo.com) IN YOUR BROWSER)!!
+3. **`Nobyrune-NX.xdelta`** FROM THE **[Releases](../../releases)** TAB!!
 
-## HOW TO BECOME A [[BIG SHOT]] (BUILD & INSTALL)
-1. DROP YOUR FILES INTO THE [[Specil]] FOLDERS SHOWN ABOVE!!
-2. RUN **`build.ps1`** IN POWERSHELL TO PATCH `main.npdm` AND `control.nacp` (`Title ID: 01001c569f058000`) AND PACK **`nobynx/out/01001c569f058000.nsp`**!!
-3. TRANSFER **`01001c569f058000.nsp`** TO YOUR [[Nintendo Switch]] AND INSTALL IT VIA **DBI** OR **TINFOIL**!!
-4. [[ENJOY YOUR NEW]] PORT!!
+## HOW TO BECOME A [[BIG SHOT]] (PATCH & INSTALL)
+
+1. DOWNLOAD **`Nobyrune-NX.xdelta`** FROM THE RELEASES PAGE!!
+2. OPEN **DELTA PATCHER**:
+   * **Original file:** SELECT YOUR CLEAN **BASE `DELTARUNE.nsp`** (`v1.0.0` / `2022.0.3.104`)!!
+   * **XDelta patch:** SELECT **`Nobyrune-NX.xdelta`**!!
+   * CLICK **Apply patch**!!
+3. YOUR `DELTARUNE.nsp` IS NOW **`Nobyrune-NX.nsp`** (`01001c569f058000`) — I’M IN [[total control]] NOW!!
+4. TRANSFER THE PATCHED **`.nsp`** TO YOUR [[Nintendo Switch]] AND INSTALL VIA **DBI** OR **TINFOIL**!!
+5. [[ENJOY YOUR NEW]] PORT — AHAHAHAHEAHEHEHAHEHEHAHHAEHAHHEAHE!!!!!1!!!!1!!!!!!
 
 ## FOUND A [[Little Glitch]]??
-OPEN AN **ISSUE** ON GITHUB WITH THE [[Chapter Number]] AND WHAT WENT WRONG — I'LL FIX IT FASTER THAN YOU CAN SAY **[[KROMER]]**!!
+
+[[#%?!]] THAT [[Annoying Dog]]!! OPEN AN **ISSUE** ON GITHUB WITH THE [[Chapter Number]] AND WHAT WENT WRONG — WE WILL FIX IT RIGHT UP!!
 
 ## [[Credits]]
-* **[[Nobyrune]] Mod & Assets:** Noby
-* **[[Nintendo Switch]] Port & Builder:** SemikMakesStuff
-* **Original [[DELTARUNE]]:** Toby Fox
 
+* **[[Nobyrune]] MOD & ASSETS:** NOBY
+* **[[Nintendo Switch]] PORT:** SEMIKMAKESSTUFF
+* **ORIGINAL [[DELTARUNE]]:** TOBY FOX
