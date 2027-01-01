@@ -1,0 +1,35 @@
+# Nintendo Switch keys & console dumps
+*.keys
+prod.keys
+title.keys
+
+# Compiled Switch packages & NCA files
+*.nsp
+*.xci
+*.nca
+*.nro
+*.nso
+*.nrr
+nobynx/out/
+nobynx/nca/
+
+# Copyrighted Switch exefs & control binaries
+nobynx/exefs/
+nobynx/ctrl/control.nacp
+nobynx/ctrl/*.dat
+
+# GameMaker data archives & large game audio
+*.win
+*.dat
+*.ogg
+*.mp4
+nobynx/romfs/
+
+# Backups, temp folders, and OS files
+*.bak
+backup_*
+orig_romfs/
+dr_*_nca/
+dr_*_exefs/
+.DS_Store
+Thumbs.db
