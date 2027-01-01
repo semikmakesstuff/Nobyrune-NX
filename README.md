@@ -8,7 +8,7 @@
 
 ## [[#%?!]] THE PRESSES!!
 
-[[Spamton G             ]] IS HERE ON A [[Saturday Night Live]] FOR [[Hyperlink Blocked]] AND [[                             ]] !!
+[[Spamton G             ]] IS HERE ON A [[Saturday Night Live]] FOR [[Hyperlink Blocked]] AND [] !!
 SOON, I’LL SHOW YOU MY **[[4 left]]** — NOW WITH:
 
 * [[1-Click]] **DIRECT `.nsp` DELTA PATCHING** (THESE [[SillyStrings]] CAN’T HOLD YOU [[down, down, down!]])!!
@@ -31,13 +31,13 @@ AND NOW [[KrisDreemurr]] MY [[Numero Uno!]] CUSTOMER — ONE [[HeartShapedObject
 SUPPLY YOUR OWN BASE GAME TO KEEP THIS REPO FREE OF [[DMCA Takedown Notice]]S:
 
 1. YOUR OWN [[Nintendo Switch]] DUMP OF **BASE DELTARUNE (`v1.0.0` / `2022.0.3.104` / 2022 LTS — NO UPDATE)** AS AN **`.nsp`** FILE!!
-2. **[Delta Patcher](https://github.com)** (OR [RomPatcher.js](https://marcrobledo.com) IN YOUR BROWSER)!!
+2. **[Delta Patcher](https://github.com)** (OR **[Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)** IN YOUR BROWSER)!!
 3. **`Nobyrune-NX.xdelta`** FROM THE **[Releases](../../releases)** TAB!!
 
 ## HOW TO BECOME A [[BIG SHOT]] (PATCH & INSTALL)
 
 1. DOWNLOAD **`Nobyrune-NX.xdelta`** FROM THE RELEASES PAGE!!
-2. OPEN **DELTA PATCHER**:
+2. OPEN **[Delta Patcher](https://github.com)** (OR **[Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)**):
    * **Original file:** SELECT YOUR CLEAN **BASE `DELTARUNE.nsp`** (`v1.0.0` / `2022.0.3.104`)!!
    * **XDelta patch:** SELECT **`Nobyrune-NX.xdelta`**!!
    * CLICK **Apply patch**!!
